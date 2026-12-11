@@ -1,0 +1,72 @@
+---
+---
+@import "{{ site.theme }}";
+
+// ゲームの配色: 夜空の黒紫、紫の光、金の枠、コウモリのピンク
+$bg: #161226;
+$panel: #231c3a;
+$edge: #4b3a7a;
+$text: #ece8f7;
+$muted: #b3a9d1;
+$gold: #f4c542;
+$pink: #e0489a;
+
+body {
+  background: $bg;
+  color: $text;
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+}
+
+.page-header {
+  background-color: #1b1233;
+  background-image: linear-gradient(160deg, #0f0a1f 0%, #2a1650 55%, #5b1f6e 100%);
+  border-bottom: 4px solid $gold;
+  padding: 3rem 1rem 2.5rem;
+}
+
+.project-name {
+  color: $gold;
+  letter-spacing: 0.06em;
+  text-shadow: 0 2px 0 #000, 0 0 18px rgba(224, 72, 154, 0.6);
+}
+
+.project-tagline {
+  color: $muted;
+  opacity: 1;
+}
+
+.main-content {
+  background: $panel;
+  border: 2px solid $edge;
+  border-radius: 8px;
+  color: $text;
+  margin: 1.5rem auto;
+  padding: 1.5rem 1.5rem 2rem;
+  max-width: 52rem;
+
+  h1, h2, h3, h4 { color: $gold; }
+  h1 { border-bottom: 2px solid $edge; padding-bottom: 0.4rem; }
+  h2 {
+    border-left: 6px solid $pink;
+    padding-left: 0.6rem;
+    margin-top: 2.2rem;
+    border-bottom: none;
+  }
+  h3 { color: #ffd98a; }
+  a { color: #8fd3ff; }
+  strong { color: #fff; }
+  code { background: #120d22; color: $gold; }
+  hr { background: $edge; }
+  ul li::marker { color: $pink; }
+  blockquote { border-left: 4px solid $pink; color: $muted; }
+  table { color: $text; }
+  th { background: #120d22; color: $gold; }
+  td, th { border: 1px solid $edge; }
+}
+
+.site-footer, .site-footer-owner, .site-footer-credits { color: $muted; }
+
+@media screen and (max-width: 42em) {
+  .page-header { padding: 2rem 1rem; }
+  .main-content { margin: 1rem 0.5rem; padding: 1rem; }
+}
