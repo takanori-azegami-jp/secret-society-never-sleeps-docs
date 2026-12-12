@@ -9,7 +9,7 @@ lang: en
 
 # Privacy Policy
 
-This policy explains how the iOS app "Secret Society Never Sleeps" (the "App"), provided by Takanori Azegami (the "Developer"), handles your information. The App is available in Japanese only.
+This policy explains how the iOS app "Secret Society Never Sleeps" (the "App"), provided by Takanori Azegami (the "Developer"), handles your information. The App is available in Japanese and English.
 
 ## 1. Summary
 
@@ -22,8 +22,9 @@ The following is stored only on your device.
 - Your organization's name, game progress, and records of staff and products (save data)
 - Results of finished 20-year runs, and achievements
 - Settings such as game speed and sound/BGM on-off
+- Whether you have purchased the paid features
 
-The Developer does not receive any of this. Deleting the App deletes it all.
+The Developer does not receive any of this. Deleting the App deletes this information from the device. If you use device backups (such as iCloud), it may be included in them.
 
 ## 3. Information that leaves the App by your action
 
@@ -50,7 +51,7 @@ When you share a results image, the standard iOS share sheet opens. The image co
 
 ## 5. Deleting your data
 
-Deleting the App from your device deletes all records on the device. The Developer holds no game records to delete. Contact emails remain in the Developer's mailbox; to request deletion, write to the address below.
+Deleting the App from your device deletes all records on the device. You manage any records included in your device backups through the backup service. The Developer holds no game records to delete. Contact emails remain in the Developer's mailbox; to request deletion, write to the address below.
 
 ## 6. Children's privacy
 
@@ -67,4 +68,4 @@ Email: t.azegami213@gmail.com
 ## 9. Dates
 
 - Established: 2026/12/11
-- Last updated: 2026/12/11
+- Last updated: 2026/12/13
